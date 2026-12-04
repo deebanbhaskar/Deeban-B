@@ -1,9 +1,9 @@
-# Deeban-B# Deeban B
-### Computer Science Engineering Student | Aspiring Software Developer
+## Deeban-B
+## Computer Science Engineering Student | Aspiring Software Developer
 
 📍 Tamil Nadu, India  
-📧 Your Email Address  
-💻 [GitHub](https://github.com/your-username) | [LinkedIn](https://linkedin.com/in/your-profile)
+📧 deeban.baskar7@gmail.com
+💻 [GitHub](https://github.com/) | [LinkedIn](https://linkedin.com/in/)
 
 ---
 
@@ -56,8 +56,8 @@ Saveetha Engineering College
 
 ## 📫 Connect With Me
 
-- **GitHub:** https://github.com/your-username
-- **LinkedIn:** https://linkedin.com/in/your-profile
+- **GitHub:** https://github.com/
+- **LinkedIn:** https://linkedin.com/in/
 - **Email:** Your Email Address
 
 ---
